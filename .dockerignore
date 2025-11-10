@@ -1,0 +1,66 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+docker-entrypoint.sh
+docker/
+
+# Documentation
+*.md
+ISSUE_TEMPLATE.md
+LICENSE.txt
+UPGRADING.txt
+WHATSNEW.md
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+cache/
+
+# Test files
+setup/test/
+*.test.php
+
+# Development files
+node_modules/
+npm-debug.log
+yarn.lock
+package-lock.json
+
+# OS files
+.DS_Store
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
